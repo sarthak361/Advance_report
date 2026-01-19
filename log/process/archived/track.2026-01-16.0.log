@@ -1,0 +1,1286 @@
+2026-01-16 12:45:38 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 12:45:38 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 12:45:38 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 12:45:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 12:45:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 12:45:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 12:46:23 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 12:46:23 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 12:46:23 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 12:48:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 12:48:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 12:48:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 12:48:48 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: sarthak
+2026-01-16 12:49:14 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username rahul: USER
+2026-01-16 12:49:14 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rahul
+2026-01-16 12:49:14 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: rahul
+2026-01-16 12:49:14 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: rahul
+2026-01-16 12:49:22 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username kkk: USER
+2026-01-16 12:49:22 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_kkk
+2026-01-16 12:49:22 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: kkk
+2026-01-16 12:49:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 12:49:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 12:49:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 12:49:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report fetched successfully for client: ram
+2026-01-16 12:49:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 12:49:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 12:49:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 12:49:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: sarthak
+2026-01-16 13:17:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:17:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:17:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:17:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 10 items for client: sarthak
+2026-01-16 13:17:41 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 13:17:41 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 13:17:41 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 13:17:41 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 10 items for client: ram
+2026-01-16 13:17:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username rkk: USER
+2026-01-16 13:17:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rkk
+2026-01-16 13:17:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: rkk
+2026-01-16 13:18:03 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:18:03 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:18:03 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:18:03 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 10 items for client: sarthak
+2026-01-16 13:19:14 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:19:14 [http-nio-8081-exec-9] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:19:14 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:19:14 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 500 items for client: sarthak
+2026-01-16 13:19:43 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:19:43 [http-nio-8081-exec-10] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:19:43 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:19:43 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 13:20:36 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:20:36 [http-nio-8081-exec-1] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:20:36 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:20:36 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 13:21:07 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:21:07 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:21:07 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:21:07 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 13:21:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:21:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:21:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:21:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 13:23:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username rahul: USER
+2026-01-16 13:23:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rahul
+2026-01-16 13:23:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: rahul
+2026-01-16 13:23:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 2 items for client: rahul
+2026-01-16 13:27:13 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username rahul: USER
+2026-01-16 13:27:13 [http-nio-8081-exec-9] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rahul
+2026-01-16 13:27:13 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: rahul
+2026-01-16 13:27:13 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 1 items for client: rahul
+2026-01-16 13:27:37 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username rahul: USER
+2026-01-16 13:27:37 [http-nio-8081-exec-10] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rahul
+2026-01-16 13:27:37 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: rahul
+2026-01-16 13:27:37 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 1 items for client: rahul
+2026-01-16 13:27:53 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username rahul: USER
+2026-01-16 13:27:53 [http-nio-8081-exec-1] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rahul
+2026-01-16 13:27:53 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: rahul
+2026-01-16 13:27:53 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 2 items for client: rahul
+2026-01-16 13:29:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:29:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:29:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:29:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:29:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:29:33 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:29:37 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:29:37 [http-nio-8081-exec-8] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:29:37 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:31:03 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:31:03 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:31:03 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:31:08 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:31:08 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:31:08 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:31:15 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:31:15 [http-nio-8081-exec-6] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:31:15 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:33:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:33:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:33:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:35:01 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:35:01 [http-nio-8081-exec-10] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:35:01 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:37:23 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:37:23 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:37:23 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:38:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:38:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:38:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:40:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:40:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:40:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:40:18 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 50 items for client: SUPER
+2026-01-16 13:41:07 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:41:07 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:41:07 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:41:07 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 500 items for client: SUPER
+2026-01-16 13:42:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:42:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:42:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:42:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 27 items for client: SUPER
+2026-01-16 13:42:51 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:42:51 [http-nio-8081-exec-7] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:42:51 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:42:51 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 0 items for client: SUPER
+2026-01-16 13:43:03 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:43:03 [http-nio-8081-exec-8] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:43:03 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:43:03 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 0 items for client: SUPER
+2026-01-16 13:43:28 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:43:28 [http-nio-8081-exec-9] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:43:28 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:43:28 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 500 items for client: SUPER
+2026-01-16 13:51:34 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:51:34 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:51:34 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:51:35 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 500 items for client: SUPER
+2026-01-16 13:51:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:51:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:51:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:51:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 2 items for client: SUPER
+2026-01-16 13:51:55 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:51:55 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:51:55 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:51:55 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 2 items for client: SUPER
+2026-01-16 13:52:03 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 13:52:03 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:52:03 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 13:52:03 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 2 items for client: SUPER
+2026-01-16 13:52:15 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:52:15 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:52:15 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:52:53 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:52:53 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:52:53 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:56:46 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:56:46 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:56:46 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:56:47 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 13:57:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 13:57:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 13:57:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 13:57:44 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 67 items for client: sarthak
+2026-01-16 13:57:57 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:57:57 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:57:57 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:57:57 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 2 items for client: super
+2026-01-16 13:58:12 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 13:58:12 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 13:58:12 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 13:58:12 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 2 items for client: super
+2026-01-16 15:31:26 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:31:26 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:31:26 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:31:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:31:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:31:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:31:41 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:31:41 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:31:41 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:31:42 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 15:31:59 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:31:59 [http-nio-8081-exec-7] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:31:59 [http-nio-8081-exec-7] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:31:59 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:32:04 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username admin: ADMIN
+2026-01-16 15:32:04 [http-nio-8081-exec-9] WARN  tracklogger -
+				Admin admin has no managed users
+2026-01-16 15:32:04 [http-nio-8081-exec-9] INFO  tracklogger -
+				ADMIN: Accessing personal tables: request_log_admin
+2026-01-16 15:32:04 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: admin
+2026-01-16 15:32:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:32:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:32:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:32:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:32:18 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 15:32:18 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:32:18 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 15:33:06 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 15:33:06 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:33:06 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 15:34:45 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username SUPER: SUPER
+2026-01-16 15:34:45 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:34:45 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-16 15:35:04 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:35:04 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:35:04 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:35:14 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarth: USER
+2026-01-16 15:35:14 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarth
+2026-01-16 15:35:14 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarth
+2026-01-16 15:35:34 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:35:34 [http-nio-8081-exec-8] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:35:34 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:38:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:38:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:38:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:38:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 15:38:38 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:38:38 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:38:38 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:38:42 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:38:42 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:38:42 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:38:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:38:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:38:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:38:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:40:22 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:40:22 [http-nio-8081-exec-2] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:40:22 [http-nio-8081-exec-2] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:40:22 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:40:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:40:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:40:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:42:08 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:42:08 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:42:08 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:44:03 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:44:03 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:44:03 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:44:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:44:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:44:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:44:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 15:45:05 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:45:05 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:45:05 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:45:05 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 10 items for client: sarthak
+2026-01-16 15:45:24 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:45:24 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:45:24 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:45:24 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 500 items for client: sarthak
+2026-01-16 15:45:43 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:45:43 [http-nio-8081-exec-7] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:45:43 [http-nio-8081-exec-7] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:45:43 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:45:43 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 500 items for client: admin1
+2026-01-16 15:45:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:45:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:45:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:45:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:45:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin1
+2026-01-16 15:47:57 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:47:58 [http-nio-8081-exec-2] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:47:58 [http-nio-8081-exec-2] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:47:58 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:47:58 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin1
+2026-01-16 15:48:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:48:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:48:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:51:58 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:51:58 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:51:58 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:52:16 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:52:16 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:52:16 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:52:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 15:52:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 15:52:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 15:52:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 10 items for client: sarthak
+2026-01-16 15:52:50 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:52:50 [http-nio-8081-exec-4] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:52:50 [http-nio-8081-exec-4] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:52:50 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:52:50 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin1
+2026-01-16 15:53:09 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 15:53:09 [http-nio-8081-exec-5] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 15:53:09 [http-nio-8081-exec-5] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 15:53:09 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 15:53:09 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 15:53:46 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:53:46 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:53:46 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:57:32 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 15:57:32 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 15:57:32 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 15:57:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 15:57:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 15:57:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 15:57:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 10 items for client: ram
+2026-01-16 15:58:24 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 15:58:24 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 15:58:24 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 15:58:24 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 10 items for client: ram
+2026-01-16 15:58:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 15:58:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 15:58:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 15:58:30 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 10 items for client: ram
+2026-01-16 15:58:37 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 15:58:37 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 15:58:37 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 15:58:37 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 500 items for client: ram
+2026-01-16 15:59:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 15:59:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 15:59:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 15:59:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 1 items for client: ram
+2026-01-16 15:59:17 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 15:59:17 [http-nio-8081-exec-9] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 15:59:17 [http-nio-8081-exec-9] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 15:59:17 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 15:59:17 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 1 items for client: admin1
+2026-01-16 15:59:29 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 15:59:29 [http-nio-8081-exec-10] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 15:59:29 [http-nio-8081-exec-10] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 15:59:29 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 15:59:29 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 1 items for client: admin2
+2026-01-16 16:00:10 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:00:10 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:00:10 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:05:15 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:05:15 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:05:15 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:05:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:05:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:05:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:05:23 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 300 items for client: sarthak
+2026-01-16 16:05:33 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 16:05:33 [http-nio-8081-exec-5] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 16:05:33 [http-nio-8081-exec-5] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 16:05:33 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 16:06:44 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 16:06:45 [http-nio-8081-exec-3] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 16:06:45 [http-nio-8081-exec-3] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 16:06:45 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 16:09:48 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 16:09:49 [http-nio-8081-exec-2] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 16:09:49 [http-nio-8081-exec-2] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 16:09:49 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 16:09:49 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 300 items for client: admin1
+2026-01-16 16:09:59 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:09:59 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:09:59 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:09:59 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 300 items for client: sarthak
+2026-01-16 16:10:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:10:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:10:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:11:19 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:11:19 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:11:19 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:11:20 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 300 items for client: super
+2026-01-16 16:11:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:11:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:11:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:11:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 300 items for client: sarthak
+2026-01-16 16:11:48 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:11:48 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:11:48 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:11:48 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 16:12:43 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username rahul: USER
+2026-01-16 16:12:43 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_rahul
+2026-01-16 16:12:43 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: rahul
+2026-01-16 16:12:43 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 2 items for client: rahul
+2026-01-16 16:12:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 16:12:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 16:12:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 16:12:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 2 items for client: ram
+2026-01-16 16:13:11 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 16:13:11 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 16:13:11 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 16:13:11 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 2 items for client: ram
+2026-01-16 16:13:36 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:13:36 [http-nio-8081-exec-8] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:13:36 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:13:36 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 2 items for client: sarthak
+2026-01-16 16:13:46 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 16:13:46 [http-nio-8081-exec-9] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 16:13:46 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 16:13:46 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 2 items for client: ram
+2026-01-16 16:16:13 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:16:13 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:16:13 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:16:13 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 2 items for client: super
+2026-01-16 16:19:07 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:19:07 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:19:07 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:19:08 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 1500 items for client: super
+2026-01-16 16:19:55 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:19:55 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:19:55 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:19:55 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 500 items for client: sarthak
+2026-01-16 16:20:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 16:20:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 16:20:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 16:20:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 500 items for client: sarthak
+2026-01-16 16:20:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 16:20:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 16:20:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 16:20:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 16:20:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 500 items for client: admin1
+2026-01-16 16:20:47 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 16:20:47 [http-nio-8081-exec-9] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 16:20:47 [http-nio-8081-exec-9] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 16:20:47 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 16:20:47 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 500 items for client: admin2
+2026-01-16 16:57:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:57:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:57:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:57:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 16:57:58 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:57:58 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:57:58 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:57:58 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 500 items for client: super
+2026-01-16 16:59:08 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 16:59:08 [http-nio-8081-exec-6] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 16:59:08 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 16:59:08 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 1500 items for client: super
+2026-01-16 17:00:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 17:00:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 17:00:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 17:00:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 27 items for client: super
+2026-01-16 17:04:27 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:04:27 [http-nio-8081-exec-10] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:04:27 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:04:27 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 1 items for client: ram
+2026-01-16 17:05:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:05:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:05:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:05:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 0 items for client: ram
+2026-01-16 17:05:16 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:05:16 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:05:16 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:05:16 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 0 items for client: ram
+2026-01-16 17:05:30 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:05:30 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:05:30 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:05:30 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 93 items for client: ram
+2026-01-16 17:05:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:05:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:05:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:05:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 1 items for client: ram
+2026-01-16 17:06:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:06:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:06:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:06:16 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 500 items for client: ram
+2026-01-16 17:06:45 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:06:45 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:06:45 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:06:45 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 500 items for client: ram
+2026-01-16 17:06:52 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username ram: USER
+2026-01-16 17:06:52 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_ram
+2026-01-16 17:06:52 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: ram
+2026-01-16 17:06:52 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 500 items for client: ram
+2026-01-16 17:22:03 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 17:22:03 [http-nio-8081-exec-10] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 17:22:03 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 17:22:03 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 500 items for client: sarthak
+2026-01-16 17:24:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 17:24:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 17:24:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 17:24:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 17:24:06 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 500 items for client: admin1
+2026-01-16 17:24:47 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:24:47 [http-nio-8081-exec-4] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:24:47 [http-nio-8081-exec-4] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:24:47 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:24:47 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 1500 items for client: admin2
+2026-01-16 17:25:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:25:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:25:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:25:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:25:50 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 17:26:48 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:26:48 [http-nio-8081-exec-8] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:26:48 [http-nio-8081-exec-8] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:26:48 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:26:48 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 17:27:19 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:27:19 [http-nio-8081-exec-9] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:27:19 [http-nio-8081-exec-9] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:27:19 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:27:19 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 8 items for client: admin2
+2026-01-16 17:27:42 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:27:42 [http-nio-8081-exec-10] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:27:42 [http-nio-8081-exec-10] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:27:42 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:27:42 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 8 items for client: admin2
+2026-01-16 17:28:03 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:28:03 [http-nio-8081-exec-1] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:28:03 [http-nio-8081-exec-1] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:28:03 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:28:03 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 8 items for client: admin2
+2026-01-16 17:49:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 17:49:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 17:49:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 17:49:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 0 items for client: sarthak
+2026-01-16 17:49:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 17:49:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 17:49:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 17:49:21 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 17:49:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 17:49:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 17:49:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 17:49:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 17:50:29 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 17:50:29 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 17:50:29 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 17:50:29 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 17:50:59 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 17:50:59 [http-nio-8081-exec-6] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 17:50:59 [http-nio-8081-exec-6] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 17:50:59 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 17:50:59 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 5 items for client: admin1
+2026-01-16 17:51:38 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:51:38 [http-nio-8081-exec-7] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:51:38 [http-nio-8081-exec-7] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:51:38 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:51:38 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 17:52:33 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:52:33 [http-nio-8081-exec-8] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:52:33 [http-nio-8081-exec-8] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:52:33 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:52:33 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 0 items for client: admin2
+2026-01-16 17:52:43 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 17:52:43 [http-nio-8081-exec-9] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 17:52:43 [http-nio-8081-exec-9] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 17:52:43 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 17:52:43 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 17:52:48 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username admin22: ADMIN
+2026-01-16 17:52:48 [http-nio-8081-exec-10] WARN  tracklogger -
+				Admin admin22 has no managed users
+2026-01-16 17:52:48 [http-nio-8081-exec-10] INFO  tracklogger -
+				ADMIN: Accessing personal tables: request_log_admin22
+2026-01-16 17:52:48 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: admin22
+2026-01-16 17:53:00 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username suppe: USER
+2026-01-16 17:53:00 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_suppe
+2026-01-16 17:53:00 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: suppe
+2026-01-16 17:53:05 [http-nio-8081-exec-4] ERROR tracklogger -
+				clientId is missing
+2026-01-16 17:53:17 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 17:53:17 [http-nio-8081-exec-6] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 17:53:17 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 17:53:17 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 17:58:26 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 17:58:26 [http-nio-8081-exec-9] INFO  tracklogger -
+				SUPER: Accessing ALL users' tables via UNION
+2026-01-16 17:58:26 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 17:58:26 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 18:11:56 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 18:11:57 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 18:11:57 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 18:11:58 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 18:13:00 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:13:00 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:13:00 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:13:00 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:13:21 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 18:13:21 [http-nio-8081-exec-6] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 18:13:21 [http-nio-8081-exec-6] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 18:13:21 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 18:13:21 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 5 items for client: admin1
+2026-01-16 18:13:36 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 18:13:36 [http-nio-8081-exec-7] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 18:13:36 [http-nio-8081-exec-7] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 18:13:36 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 18:13:36 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 18:15:39 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 18:15:39 [http-nio-8081-exec-10] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 18:15:39 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 18:15:39 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 5000 items for client: super
+2026-01-16 18:16:12 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 18:16:12 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 18:16:12 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 18:16:12 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 5000 items for client: super
+2026-01-16 18:16:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 18:16:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 18:16:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 18:16:30 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 5000 items for client: super
+2026-01-16 18:16:31 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 18:16:31 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 18:16:31 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 18:16:32 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 5000 items for client: super
+2026-01-16 18:29:50 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:29:50 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:29:50 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:29:50 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:30:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:30:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:30:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:30:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:30:52 [http-nio-8081-exec-8] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:30:52 [http-nio-8081-exec-8] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:30:52 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:30:52 [http-nio-8081-exec-8] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:31:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:31:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:31:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:31:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:31:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:31:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:31:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:31:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:39:35 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:39:35 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:39:35 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:39:35 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:41:48 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username sarthak: USER
+2026-01-16 18:41:48 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER: Accessing personal tables: request_log_sarthak
+2026-01-16 18:41:48 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: sarthak
+2026-01-16 18:41:48 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 5 items for client: sarthak
+2026-01-16 18:42:58 [http-nio-8081-exec-9] INFO  tracklogger -
+				Role detected for username admin1: ADMIN
+2026-01-16 18:42:58 [http-nio-8081-exec-9] INFO  tracklogger -
+				Admin admin1 managing users: [sarthak]
+2026-01-16 18:42:58 [http-nio-8081-exec-9] INFO  tracklogger -
+				ADMIN admin1: Accessing managed users tables: [sarthak]
+2026-01-16 18:42:58 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: admin1
+2026-01-16 18:42:58 [http-nio-8081-exec-9] INFO  tracklogger -
+				Successfully fetched 5 items for client: admin1
+2026-01-16 18:45:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for username admin2: ADMIN
+2026-01-16 18:45:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Admin admin2 managing users: [ram,  rahul]
+2026-01-16 18:45:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				ADMIN admin2: Accessing managed users tables: [ram,  rahul]
+2026-01-16 18:45:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: admin2
+2026-01-16 18:45:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Successfully fetched 10 items for client: admin2
+2026-01-16 19:00:44 [http-nio-8081-exec-5] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 19:00:44 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 19:00:44 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 19:00:45 [http-nio-8081-exec-5] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 19:00:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 19:00:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 19:00:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 19:00:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 19:01:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 19:01:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 19:01:03 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 19:01:04 [http-nio-8081-exec-7] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 19:01:52 [http-nio-8081-exec-1] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 19:01:52 [http-nio-8081-exec-1] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 19:01:52 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 19:01:53 [http-nio-8081-exec-1] INFO  tracklogger -
+				Successfully fetched 10 items for client: super
+2026-01-16 19:02:11 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for username super: SUPER
+2026-01-16 19:02:11 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER: Dynamically unioned 4 log tables
+2026-01-16 19:02:11 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-16 19:02:11 [http-nio-8081-exec-3] INFO  tracklogger -
+				Successfully fetched 10 items for client: super

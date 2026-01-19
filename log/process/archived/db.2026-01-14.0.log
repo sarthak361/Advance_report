@@ -1,0 +1,393 @@
+2026-01-14 10:50:27:539 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 10:50:27:596 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 11:22:52:606 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 11:22:53:207 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 11:22:53:241 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 11:26:58:819 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 11:26:59:314 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 11:26:59:326 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 11:27:09:225 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 11:27:09:230 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 11:27:09:235 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 11:27:28:178 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 11:27:28:180 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 11:27:28:188 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 11:27:54:671 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 11:27:54:674 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 11:27:54:680 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 11:28:52:350 [http-nio-8081-exec-6] - Executing count query
+2026-01-14 11:28:52:354 [http-nio-8081-exec-6] - Executing data query
+2026-01-14 11:28:52:359 [http-nio-8081-exec-6] - Executing graph query
+2026-01-14 11:29:50:181 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 11:29:50:185 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 11:29:50:189 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 11:32:41:893 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 11:32:41:897 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 11:32:41:902 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 11:32:52:007 [http-nio-8081-exec-2] - Executing count query
+2026-01-14 11:32:52:010 [http-nio-8081-exec-2] - Executing data query
+2026-01-14 11:32:52:015 [http-nio-8081-exec-2] - Executing graph query
+2026-01-14 11:49:07:167 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 11:49:07:183 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 11:49:07:197 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 11:54:19:626 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 11:54:19:636 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 11:54:19:644 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 11:54:46:683 [http-nio-8081-exec-8] - Executing count query
+2026-01-14 11:54:46:689 [http-nio-8081-exec-8] - Executing data query
+2026-01-14 11:54:46:694 [http-nio-8081-exec-8] - Executing graph query
+2026-01-14 11:55:29:917 [http-nio-8081-exec-9] - Executing count query
+2026-01-14 11:55:29:928 [http-nio-8081-exec-9] - Executing data query
+2026-01-14 11:55:29:933 [http-nio-8081-exec-9] - Executing graph query
+2026-01-14 11:58:18:461 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 11:58:19:234 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 11:58:19:267 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 12:00:15:522 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 12:00:15:532 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 12:00:15:548 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 12:00:20:856 [http-nio-8081-exec-6] - Executing count query
+2026-01-14 12:00:20:861 [http-nio-8081-exec-6] - Executing data query
+2026-01-14 12:00:20:878 [http-nio-8081-exec-6] - Executing graph query
+2026-01-14 12:00:36:645 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 12:00:36:649 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 12:00:36:662 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 12:01:56:347 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 12:01:56:352 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 12:01:56:360 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 12:02:02:194 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 12:02:02:202 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 12:02:02:207 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 12:02:35:739 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 12:02:35:744 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 12:02:35:747 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 12:02:59:301 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 12:02:59:304 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 12:02:59:309 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 12:03:33:241 [http-nio-8081-exec-2] - Executing count query
+2026-01-14 12:03:33:251 [http-nio-8081-exec-2] - Executing data query
+2026-01-14 12:03:33:260 [http-nio-8081-exec-2] - Executing graph query
+2026-01-14 12:03:49:061 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 12:03:49:063 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 12:03:49:065 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 12:04:05:006 [http-nio-8081-exec-6] - Executing count query
+2026-01-14 12:04:05:006 [http-nio-8081-exec-6] - Executing data query
+2026-01-14 12:04:05:016 [http-nio-8081-exec-6] - Executing graph query
+2026-01-14 12:05:49:893 [http-nio-8081-exec-8] - Executing count query
+2026-01-14 12:05:49:903 [http-nio-8081-exec-8] - Executing data query
+2026-01-14 12:05:49:909 [http-nio-8081-exec-8] - Executing graph query
+2026-01-14 12:06:17:193 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 12:06:17:198 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 12:06:17:204 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 12:06:32:180 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 12:06:32:184 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 12:06:32:187 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 12:37:20:517 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 12:37:21:032 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 12:37:21:065 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 12:37:59:806 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 12:37:59:815 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 12:37:59:822 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 12:38:58:473 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 12:38:58:477 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 12:38:58:485 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 12:44:14:013 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 12:44:14:759 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 12:44:14:780 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 12:44:53:292 [http-nio-8081-exec-2] - Executing count query
+2026-01-14 12:44:53:299 [http-nio-8081-exec-2] - Executing data query
+2026-01-14 12:44:53:305 [http-nio-8081-exec-2] - Executing graph query
+2026-01-14 12:48:05:630 [http-nio-8081-exec-6] - Executing count query
+2026-01-14 12:48:05:638 [http-nio-8081-exec-6] - Executing data query
+2026-01-14 12:48:05:649 [http-nio-8081-exec-6] - Executing graph query
+2026-01-14 12:48:25:778 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 12:48:25:788 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 12:48:25:796 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 12:48:51:659 [http-nio-8081-exec-9] - Executing count query
+2026-01-14 12:48:51:671 [http-nio-8081-exec-9] - Executing data query
+2026-01-14 12:48:51:687 [http-nio-8081-exec-9] - Executing graph query
+2026-01-14 12:48:55:572 [http-nio-8081-exec-8] - Executing count query
+2026-01-14 12:48:55:574 [http-nio-8081-exec-8] - Executing data query
+2026-01-14 12:48:55:590 [http-nio-8081-exec-8] - Executing graph query
+2026-01-14 12:49:48:378 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 12:49:48:382 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 12:49:48:390 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 12:50:15:757 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 12:50:15:765 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 12:50:15:765 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 12:50:30:865 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 12:50:30:867 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 12:50:30:876 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 12:53:49:993 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 12:53:49:993 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 12:53:50:002 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 12:54:07:041 [http-nio-8081-exec-6] - Executing count query
+2026-01-14 12:54:07:058 [http-nio-8081-exec-6] - Executing data query
+2026-01-14 12:54:07:066 [http-nio-8081-exec-6] - Executing graph query
+2026-01-14 12:54:38:484 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 12:54:38:484 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 12:54:38:492 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 12:55:31:518 [http-nio-8081-exec-9] - Executing count query
+2026-01-14 12:55:31:520 [http-nio-8081-exec-9] - Executing data query
+2026-01-14 12:55:31:526 [http-nio-8081-exec-9] - Executing graph query
+2026-01-14 12:55:44:206 [http-nio-8081-exec-8] - Executing count query
+2026-01-14 12:55:44:209 [http-nio-8081-exec-8] - Executing data query
+2026-01-14 12:55:44:209 [http-nio-8081-exec-8] - Executing graph query
+2026-01-14 13:08:26:799 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 13:08:26:814 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 13:08:26:822 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 13:08:54:452 [http-nio-8081-exec-2] - Executing count query
+2026-01-14 13:08:54:455 [http-nio-8081-exec-2] - Executing data query
+2026-01-14 13:08:54:458 [http-nio-8081-exec-2] - Executing graph query
+2026-01-14 13:09:14:729 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 13:09:14:732 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 13:09:14:736 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 13:09:29:544 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 13:09:29:547 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 13:09:29:555 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 13:10:59:231 [http-nio-8081-exec-9] - Executing count query
+2026-01-14 13:10:59:235 [http-nio-8081-exec-9] - Executing data query
+2026-01-14 13:10:59:238 [http-nio-8081-exec-9] - Executing graph query
+2026-01-14 13:11:59:479 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 13:11:59:479 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 13:11:59:490 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 13:12:14:801 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 13:12:14:809 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 13:12:14:821 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 13:13:54:205 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 13:13:54:221 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 13:13:54:230 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 13:14:35:538 [http-nio-8081-exec-6] - Executing count query
+2026-01-14 13:14:35:542 [http-nio-8081-exec-6] - Executing data query
+2026-01-14 13:14:35:548 [http-nio-8081-exec-6] - Executing graph query
+2026-01-14 13:14:48:194 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 13:14:48:194 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 13:14:48:204 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 13:17:50:052 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 13:17:50:064 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 13:17:50:068 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 13:22:18:229 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 13:22:18:855 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 13:22:18:887 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 13:28:42:588 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 13:28:43:320 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 13:28:43:352 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 13:31:57:590 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 13:31:58:302 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 13:31:58:353 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 13:32:08:101 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 13:32:08:101 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 13:32:08:113 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 13:40:40:904 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 13:40:41:394 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 13:40:41:417 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 13:41:15:643 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 13:41:15:648 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 13:41:15:656 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 13:41:47:078 [http-nio-8081-exec-4] - Executing count query
+2026-01-14 13:41:47:080 [http-nio-8081-exec-4] - Executing data query
+2026-01-14 13:41:47:083 [http-nio-8081-exec-4] - Executing graph query
+2026-01-14 13:41:56:125 [http-nio-8081-exec-5] - Executing count query
+2026-01-14 13:41:56:128 [http-nio-8081-exec-5] - Executing data query
+2026-01-14 13:41:56:132 [http-nio-8081-exec-5] - Executing graph query
+2026-01-14 13:43:37:521 [http-nio-8081-exec-8] - Executing count query
+2026-01-14 13:43:37:526 [http-nio-8081-exec-8] - Executing data query
+2026-01-14 13:43:37:529 [http-nio-8081-exec-8] - Executing graph query
+2026-01-14 13:43:44:249 [http-nio-8081-exec-9] - Executing count query
+2026-01-14 13:43:44:252 [http-nio-8081-exec-9] - Executing data query
+2026-01-14 13:43:44:257 [http-nio-8081-exec-9] - Executing graph query
+2026-01-14 13:44:36:253 [http-nio-8081-exec-10] - Executing count query
+2026-01-14 13:44:36:253 [http-nio-8081-exec-10] - Executing data query
+2026-01-14 13:44:36:261 [http-nio-8081-exec-10] - Executing graph query
+2026-01-14 13:46:20:362 [http-nio-8081-exec-7] - Executing count query
+2026-01-14 13:46:20:362 [http-nio-8081-exec-7] - Executing data query
+2026-01-14 13:46:20:371 [http-nio-8081-exec-7] - Executing graph query
+2026-01-14 13:46:42:595 [http-nio-8081-exec-8] - Executing count query
+2026-01-14 13:46:42:597 [http-nio-8081-exec-8] - Executing data query
+2026-01-14 13:46:42:604 [http-nio-8081-exec-8] - Executing graph query
+2026-01-14 13:46:50:961 [http-nio-8081-exec-9] - Executing count query
+2026-01-14 13:46:50:967 [http-nio-8081-exec-9] - Executing data query
+2026-01-14 13:46:50:974 [http-nio-8081-exec-9] - Executing graph query
+2026-01-14 13:48:28:722 [http-nio-8081-exec-1] - Executing count query
+2026-01-14 13:48:28:724 [http-nio-8081-exec-1] - Executing data query
+2026-01-14 13:48:28:727 [http-nio-8081-exec-1] - Executing graph query
+2026-01-14 13:48:47:203 [http-nio-8081-exec-3] - Executing count query
+2026-01-14 13:48:47:206 [http-nio-8081-exec-3] - Executing data query
+2026-01-14 13:48:47:210 [http-nio-8081-exec-3] - Executing graph query
+2026-01-14 15:29:40:943 [http-nio-8081-exec-1] - Executing count query for client: super
+2026-01-14 15:29:41:487 [http-nio-8081-exec-1] - Executing data query for client: super
+2026-01-14 15:30:01:871 [http-nio-8081-exec-4] - Executing count query for client: super
+2026-01-14 15:30:01:874 [http-nio-8081-exec-4] - Executing data query for client: super
+2026-01-14 15:30:16:936 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 15:30:16:938 [http-nio-8081-exec-5] - Executing graph query for client: SUPER
+2026-01-14 15:30:16:963 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 15:30:51:379 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 15:30:51:382 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 15:31:10:126 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 15:31:10:129 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 15:31:16:970 [http-nio-8081-exec-8] - Executing count query for client: SUPER
+2026-01-14 15:31:16:973 [http-nio-8081-exec-8] - Executing data query for client: SUPER
+2026-01-14 15:32:05:831 [http-nio-8081-exec-9] - Executing count query for client: SUPER
+2026-01-14 15:32:05:834 [http-nio-8081-exec-9] - Executing data query for client: SUPER
+2026-01-14 15:32:52:263 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 15:32:52:277 [http-nio-8081-exec-10] - Executing data query for client: SUPER
+2026-01-14 15:33:05:428 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 15:33:05:432 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 15:33:05:434 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 15:34:10:201 [http-nio-8081-exec-4] - Executing count query for client: SUPER
+2026-01-14 15:34:10:204 [http-nio-8081-exec-4] - Executing graph query for client: SUPER
+2026-01-14 15:34:10:207 [http-nio-8081-exec-4] - Executing data query for client: SUPER
+2026-01-14 15:39:54:455 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 15:39:54:459 [http-nio-8081-exec-7] - Executing graph query for client: SUPER
+2026-01-14 15:39:54:463 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 15:40:05:010 [http-nio-8081-exec-8] - Executing count query for client: SUPER
+2026-01-14 15:40:05:012 [http-nio-8081-exec-8] - Executing graph query for client: SUPER
+2026-01-14 15:40:05:018 [http-nio-8081-exec-8] - Executing data query for client: SUPER
+2026-01-14 15:40:26:400 [http-nio-8081-exec-9] - Executing count query for client: SUPER
+2026-01-14 15:40:26:409 [http-nio-8081-exec-9] - Executing data query for client: SUPER
+2026-01-14 15:40:33:911 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 15:40:33:911 [http-nio-8081-exec-10] - Executing data query for client: SUPER
+2026-01-14 15:59:55:437 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 15:59:56:336 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:02:15:040 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 16:02:15:071 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 16:02:55:176 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 16:02:55:199 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 16:02:57:865 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 16:02:57:880 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 16:02:59:223 [http-nio-8081-exec-8] - Executing count query for client: SUPER
+2026-01-14 16:02:59:246 [http-nio-8081-exec-8] - Executing data query for client: SUPER
+2026-01-14 16:03:00:520 [http-nio-8081-exec-9] - Executing count query for client: SUPER
+2026-01-14 16:03:00:553 [http-nio-8081-exec-9] - Executing data query for client: SUPER
+2026-01-14 16:03:01:602 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 16:03:01:624 [http-nio-8081-exec-10] - Executing data query for client: SUPER
+2026-01-14 16:03:02:548 [http-nio-8081-exec-1] - Executing count query for client: SUPER
+2026-01-14 16:03:02:563 [http-nio-8081-exec-1] - Executing data query for client: SUPER
+2026-01-14 16:03:03:560 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:03:03:584 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:03:04:943 [http-nio-8081-exec-3] - Executing count query for client: SUPER
+2026-01-14 16:03:04:968 [http-nio-8081-exec-3] - Executing data query for client: SUPER
+2026-01-14 16:04:29:613 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 16:04:29:644 [http-nio-8081-exec-6] - Executing graph query for client: SUPER
+2026-01-14 16:04:29:690 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 16:04:47:139 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 16:04:47:166 [http-nio-8081-exec-7] - Executing graph query for client: SUPER
+2026-01-14 16:04:47:199 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 16:04:56:093 [http-nio-8081-exec-8] - Executing count query for client: SUPER
+2026-01-14 16:04:56:121 [http-nio-8081-exec-8] - Executing graph query for client: SUPER
+2026-01-14 16:04:56:157 [http-nio-8081-exec-8] - Executing data query for client: SUPER
+2026-01-14 16:05:16:818 [http-nio-8081-exec-9] - Executing count query for client: SUPER
+2026-01-14 16:05:16:840 [http-nio-8081-exec-9] - Executing graph query for client: SUPER
+2026-01-14 16:05:16:887 [http-nio-8081-exec-9] - Executing data query for client: SUPER
+2026-01-14 16:06:14:358 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 16:06:14:390 [http-nio-8081-exec-10] - Executing graph query for client: SUPER
+2026-01-14 16:06:14:424 [http-nio-8081-exec-10] - Executing data query for client: SUPER
+2026-01-14 16:06:43:119 [http-nio-8081-exec-3] - Executing count query for client: SUPER
+2026-01-14 16:06:43:933 [http-nio-8081-exec-3] - Executing graph query for client: SUPER
+2026-01-14 16:06:43:995 [http-nio-8081-exec-3] - Executing data query for client: SUPER
+2026-01-14 16:07:11:608 [http-nio-8081-exec-1] - Executing count query for client: SUPER
+2026-01-14 16:07:11:636 [http-nio-8081-exec-1] - Executing graph query for client: SUPER
+2026-01-14 16:07:11:683 [http-nio-8081-exec-1] - Executing data query for client: SUPER
+2026-01-14 16:07:21:710 [http-nio-8081-exec-4] - Executing count query for client: SUPER
+2026-01-14 16:07:21:729 [http-nio-8081-exec-4] - Executing graph query for client: SUPER
+2026-01-14 16:07:21:777 [http-nio-8081-exec-4] - Executing data query for client: SUPER
+2026-01-14 16:08:00:409 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 16:08:00:429 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 16:08:19:837 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 16:08:19:863 [http-nio-8081-exec-6] - Executing graph query for client: SUPER
+2026-01-14 16:08:19:921 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 16:14:29:531 [http-nio-8081-exec-9] - Executing count query for client: SUPER
+2026-01-14 16:14:29:542 [http-nio-8081-exec-9] - Executing graph query for client: SUPER
+2026-01-14 16:14:29:554 [http-nio-8081-exec-9] - Executing data query for client: SUPER
+2026-01-14 16:14:57:031 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 16:14:57:045 [http-nio-8081-exec-10] - Executing graph query for client: SUPER
+2026-01-14 16:14:57:064 [http-nio-8081-exec-10] - Executing data query for client: SUPER
+2026-01-14 16:15:35:473 [http-nio-8081-exec-1] - Executing count query for client: SUPER
+2026-01-14 16:15:36:000 [http-nio-8081-exec-1] - Executing graph query for client: SUPER
+2026-01-14 16:15:36:044 [http-nio-8081-exec-1] - Executing data query for client: SUPER
+2026-01-14 16:15:42:643 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:15:42:654 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 16:15:42:672 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:16:05:066 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:16:05:644 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 16:16:05:681 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:19:52:291 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:19:53:094 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 16:19:53:144 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:20:57:363 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 16:20:57:375 [http-nio-8081-exec-5] - Executing graph query for client: SUPER
+2026-01-14 16:20:57:391 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 16:21:08:053 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 16:21:08:066 [http-nio-8081-exec-6] - Executing graph query for client: SUPER
+2026-01-14 16:21:08:086 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 16:21:26:570 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 16:21:26:586 [http-nio-8081-exec-7] - Executing graph query for client: SUPER
+2026-01-14 16:21:26:601 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 16:22:56:066 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:22:56:574 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 16:22:56:605 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:32:06:008 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 16:32:06:039 [http-nio-8081-exec-5] - Executing graph query for client: SUPER
+2026-01-14 16:32:06:052 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 16:33:02:300 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 16:33:02:312 [http-nio-8081-exec-6] - Executing graph query for client: SUPER
+2026-01-14 16:33:02:320 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 16:33:14:967 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 16:33:14:988 [http-nio-8081-exec-7] - Executing graph query for client: SUPER
+2026-01-14 16:33:15:012 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 16:33:40:292 [http-nio-8081-exec-1] - Executing count query for client: SUPER
+2026-01-14 16:33:40:865 [http-nio-8081-exec-1] - Executing graph query for client: SUPER
+2026-01-14 16:33:40:905 [http-nio-8081-exec-1] - Executing data query for client: SUPER
+2026-01-14 16:33:51:306 [http-nio-8081-exec-3] - Executing count query for client: SUPER
+2026-01-14 16:33:51:319 [http-nio-8081-exec-3] - Executing graph query for client: SUPER
+2026-01-14 16:33:51:333 [http-nio-8081-exec-3] - Executing data query for client: SUPER
+2026-01-14 16:33:53:246 [http-nio-8081-exec-4] - Executing count query for client: SUPER
+2026-01-14 16:33:53:254 [http-nio-8081-exec-4] - Executing graph query for client: SUPER
+2026-01-14 16:33:53:271 [http-nio-8081-exec-4] - Executing data query for client: SUPER
+2026-01-14 16:33:54:415 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 16:33:54:430 [http-nio-8081-exec-5] - Executing graph query for client: SUPER
+2026-01-14 16:33:54:444 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 16:33:55:485 [http-nio-8081-exec-6] - Executing count query for client: SUPER
+2026-01-14 16:33:55:496 [http-nio-8081-exec-6] - Executing graph query for client: SUPER
+2026-01-14 16:33:55:511 [http-nio-8081-exec-6] - Executing data query for client: SUPER
+2026-01-14 16:33:56:348 [http-nio-8081-exec-7] - Executing count query for client: SUPER
+2026-01-14 16:33:56:357 [http-nio-8081-exec-7] - Executing graph query for client: SUPER
+2026-01-14 16:33:56:372 [http-nio-8081-exec-7] - Executing data query for client: SUPER
+2026-01-14 16:33:57:174 [http-nio-8081-exec-8] - Executing count query for client: SUPER
+2026-01-14 16:33:57:202 [http-nio-8081-exec-8] - Executing graph query for client: SUPER
+2026-01-14 16:33:57:223 [http-nio-8081-exec-8] - Executing data query for client: SUPER
+2026-01-14 16:33:57:821 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 16:33:57:834 [http-nio-8081-exec-10] - Executing graph query for client: SUPER
+2026-01-14 16:33:57:848 [http-nio-8081-exec-10] - Executing data query for client: SUPER
+2026-01-14 16:33:58:693 [http-nio-8081-exec-9] - Executing count query for client: SUPER
+2026-01-14 16:33:58:708 [http-nio-8081-exec-9] - Executing graph query for client: SUPER
+2026-01-14 16:33:58:720 [http-nio-8081-exec-9] - Executing data query for client: SUPER
+2026-01-14 16:33:59:342 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:33:59:352 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 16:33:59:364 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 16:34:00:092 [http-nio-8081-exec-1] - Executing count query for client: SUPER
+2026-01-14 16:34:00:105 [http-nio-8081-exec-1] - Executing graph query for client: SUPER
+2026-01-14 16:34:00:122 [http-nio-8081-exec-1] - Executing data query for client: SUPER
+2026-01-14 16:37:49:987 [http-nio-8081-exec-2] - Executing count query for client: SUPER
+2026-01-14 16:37:50:446 [http-nio-8081-exec-2] - Executing graph query for client: SUPER
+2026-01-14 16:37:50:473 [http-nio-8081-exec-2] - Executing data query for client: SUPER
+2026-01-14 19:03:20:759 [http-nio-8081-exec-1] - Executing count query for client: SUPER
+2026-01-14 19:03:21:624 [http-nio-8081-exec-1] - Executing graph query for client: SUPER
+2026-01-14 19:03:21:715 [http-nio-8081-exec-1] - Executing data query for client: SUPER
+2026-01-14 19:04:01:589 [http-nio-8081-exec-3] - Executing summary query for client: SUPER
+2026-01-14 19:05:13:770 [http-nio-8081-exec-6] - Executing summary query for client: SUPER
+2026-01-14 19:05:22:448 [http-nio-8081-exec-7] - Executing summary query for client: SUPER
+2026-01-14 19:07:34:043 [http-nio-8081-exec-1] - Executing summary query for client: SUPER
+2026-01-14 19:07:42:765 [http-nio-8081-exec-3] - Executing summary query for client: SUPER
+2026-01-14 19:08:17:607 [http-nio-8081-exec-5] - Executing summary query for client: SUPER
+2026-01-14 19:24:12:748 [http-nio-8081-exec-3] - Executing count query for client: SUPER
+2026-01-14 19:24:12:763 [http-nio-8081-exec-3] - Executing graph query for client: SUPER
+2026-01-14 19:24:12:781 [http-nio-8081-exec-3] - Executing data query for client: SUPER
+2026-01-14 19:24:23:662 [http-nio-8081-exec-4] - Executing count query for client: SUPER
+2026-01-14 19:24:23:673 [http-nio-8081-exec-4] - Executing graph query for client: SUPER
+2026-01-14 19:24:23:692 [http-nio-8081-exec-4] - Executing data query for client: SUPER
+2026-01-14 19:24:59:936 [http-nio-8081-exec-5] - Executing count query for client: SUPER
+2026-01-14 19:24:59:951 [http-nio-8081-exec-5] - Executing graph query for client: SUPER
+2026-01-14 19:24:59:978 [http-nio-8081-exec-5] - Executing data query for client: SUPER
+2026-01-14 19:28:56:423 [http-nio-8081-exec-10] - Executing count query for client: SUPER
+2026-01-14 19:28:56:433 [http-nio-8081-exec-10] - Executing graph query for client: SUPER
+2026-01-14 19:28:56:446 [http-nio-8081-exec-10] - Executing data query for client: SUPER

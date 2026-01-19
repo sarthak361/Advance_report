@@ -1,0 +1,888 @@
+2026-01-15 10:58:21 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 10:59:36 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:01:40 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:01:48 [http-nio-8081-exec-3] WARN  tracklogger -
+				Unauthorized clientId: supeiir
+2026-01-15 11:02:00 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:02:10 [http-nio-8081-exec-5] INFO  tracklogger -
+				pageNo and pageSize are mandatory
+2026-01-15 11:02:26 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:03:27 [http-nio-8081-exec-10] INFO  tracklogger -
+				pageNo and pageSize are mandatory
+2026-01-15 11:03:43 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:04:58 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:05:31 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:05:40 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:05:59 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:06:06 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:06:18 [http-nio-8081-exec-10] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:06:30 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:07:47 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:08:32 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:08:43 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:12:37 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:12:56 [http-nio-8081-exec-10] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:23:23 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:24:11 [http-nio-8081-exec-4] INFO  tracklogger -
+				pageNo and pageSize are mandatory
+2026-01-15 11:24:42 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:25:26 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:25:58 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:26:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:26:21 [http-nio-8081-exec-10] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:26:37 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 11:26:37 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report API took 45 ms for client: SUPER
+2026-01-15 11:26:37 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 11:35:20 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:35:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:35:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:36:00 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: super
+2026-01-15 11:37:29 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:38:06 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:46:19 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:46:37 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:48:49 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:48:59 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:49:06 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:49:11 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:50:05 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:56:11 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:58:35 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:58:48 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 11:58:58 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:01:53 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:04:57 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:05:02 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:05:12 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:09:50 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:12:40 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:12:45 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:13:04 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:14:34 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:14:53 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:15:03 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:17:28 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:22:28 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:22:33 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:22:46 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:22:52 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:23:02 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:26:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:26:05 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:26:12 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:26:19 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:29:02 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:29:14 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:29:31 [http-nio-8081-exec-10] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:29:42 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:29:54 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:32:29 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:32:59 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:33:16 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:33:26 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:33:26 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report API took 32 ms for client: SUPER
+2026-01-15 12:33:26 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:34:07 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:34:08 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report API took 43 ms for client: SUPER
+2026-01-15 12:34:08 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:34:24 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:34:24 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report API took 33 ms for client: SUPER
+2026-01-15 12:34:24 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:34:34 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:40:08 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:40:46 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:40:46 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report API took 25 ms for client: SUPER
+2026-01-15 12:40:46 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:41:58 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:42:20 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:44:04 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:44:51 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:45:27 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:45:27 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report API took 41 ms for client: SUPER
+2026-01-15 12:45:27 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:45:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:45:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report API took 30 ms for client: SUPER
+2026-01-15 12:45:43 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:45:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 12:45:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report API took 37 ms for client: SUPER
+2026-01-15 12:45:54 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 12:46:57 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:47:01 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:47:31 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:48:01 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:48:12 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:48:22 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:49:24 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:49:38 [http-nio-8081-exec-10] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:49:50 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:49:58 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:50:49 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:51:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:51:56 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:52:06 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:52:22 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:52:39 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:53:34 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:54:05 [http-nio-8081-exec-10] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:54:40 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:54:49 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:55:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 12:55:17 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:04:46 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:05:03 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:16:04 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:26:04 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:32:25 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 13:32:25 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report API took 22 ms for client: SUPER
+2026-01-15 13:32:25 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 13:32:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 13:32:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report API took 20 ms for client: SUPER
+2026-01-15 13:32:42 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 13:32:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 13:32:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report API took 17 ms for client: SUPER
+2026-01-15 13:32:52 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 13:33:05 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 13:33:05 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report API took 12 ms for client: SUPER
+2026-01-15 13:33:05 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 13:34:51 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:34:56 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:38:04 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:38:14 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:41:25 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:41:36 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:41:47 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:42:09 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:42:17 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:54:09 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:54:38 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 13:55:09 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 14:01:50 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 14:01:51 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report API took 775 ms for client: SUPER
+2026-01-15 14:01:51 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 14:04:30 [http-nio-8081-exec-5] ERROR tracklogger -
+				clientId is missing
+2026-01-15 14:06:11 [http-nio-8081-exec-1] ERROR tracklogger -
+				clientId is missing
+2026-01-15 15:09:55 [http-nio-8081-exec-1] ERROR tracklogger -
+				clientId is missing
+2026-01-15 15:10:30 [http-nio-8081-exec-7] WARN  tracklogger -
+				Unauthorized clientId attempted: superr
+2026-01-15 15:12:08 [http-nio-8081-exec-4] WARN  tracklogger -
+				Unauthorized clientId attempted: superr
+2026-01-15 15:12:11 [http-nio-8081-exec-6] WARN  tracklogger -
+				Unauthorized clientId attempted: superr
+2026-01-15 15:12:17 [http-nio-8081-exec-9] WARN  tracklogger -
+				Unauthorized clientId attempted: superr
+2026-01-15 15:12:27 [http-nio-8081-exec-10] INFO  tracklogger -
+				pageNo and pageSize are mandatory
+2026-01-15 15:13:03 [http-nio-8081-exec-1] ERROR tracklogger -
+				Invalid page number: -5
+2026-01-15 15:13:34 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:13:35 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report API took 811 ms for client: super
+2026-01-15 15:13:35 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:14:06 [http-nio-8081-exec-8] ERROR tracklogger -
+				clientId is missing
+2026-01-15 15:19:08 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:19:08 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report API took 701 ms for client: super
+2026-01-15 15:19:09 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:19:36 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:19:36 [http-nio-8081-exec-5] INFO  tracklogger -
+				appy filter on message id1001689
+2026-01-15 15:19:36 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report API took 24 ms for client: super
+2026-01-15 15:19:36 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:19:57 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:19:57 [http-nio-8081-exec-6] INFO  tracklogger -
+				appy filter on message id1001689
+2026-01-15 15:19:57 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report API took 50 ms for client: super
+2026-01-15 15:19:57 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:20:56 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:20:56 [http-nio-8081-exec-3] INFO  tracklogger -
+				appy filter on message id1001689
+2026-01-15 15:20:57 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report API took 729 ms for client: super
+2026-01-15 15:20:57 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:23:10 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:23:10 [http-nio-8081-exec-1] INFO  tracklogger -
+				Applying filter: msgId LIKE 1001689
+2026-01-15 15:23:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report API took 748 ms for client: super
+2026-01-15 15:23:11 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:24:54 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:24:54 [http-nio-8081-exec-2] INFO  tracklogger -
+				Applying filter: msgId LIKE 1001689
+2026-01-15 15:24:54 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report API took 740 ms for client: super
+2026-01-15 15:24:54 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:29:24 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:29:24 [http-nio-8081-exec-1] INFO  tracklogger -
+				Applying filter: msgId LIKE 1001689
+2026-01-15 15:29:24 [http-nio-8081-exec-1] INFO  tracklogger -
+				Applying global search across msgId, destinationNo, status. searchValue=PENDING
+2026-01-15 15:29:25 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report API took 685 ms for client: super
+2026-01-15 15:29:25 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:30:07 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:30:07 [http-nio-8081-exec-3] INFO  tracklogger -
+				Applying filter: msgId LIKE 1001689
+2026-01-15 15:30:07 [http-nio-8081-exec-3] INFO  tracklogger -
+				Applying global search across msgId, destinationNo, status. searchValue=910000001689
+2026-01-15 15:30:07 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report API took 20 ms for client: super
+2026-01-15 15:30:07 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:30:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:30:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Applying global search across msgId, destinationNo, status. searchValue=910000001689
+2026-01-15 15:30:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report API took 42 ms for client: super
+2026-01-15 15:30:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:30:37 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:30:37 [http-nio-8081-exec-5] INFO  tracklogger -
+				Applying global search across msgId, destinationNo, status. searchValue=910000009
+2026-01-15 15:30:37 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report API took 37 ms for client: super
+2026-01-15 15:30:37 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:53:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 15:53:10 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report API took 125 ms for client: super
+2026-01-15 15:53:11 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 15:53:18 [http-nio-8081-exec-9] WARN  tracklogger -
+				Unauthorized clientId attempted: supere
+2026-01-15 15:53:29 [http-nio-8081-exec-10] ERROR tracklogger -
+				clientId is missing
+2026-01-15 15:53:37 [http-nio-8081-exec-2] WARN  tracklogger -
+				Unauthorized clientId attempted: supee
+2026-01-15 15:54:09 [http-nio-8081-exec-3] WARN  tracklogger -
+				Unauthorized clientId attempted: supee
+2026-01-15 15:54:12 [http-nio-8081-exec-4] WARN  tracklogger -
+				Unauthorized clientId attempted: supee
+2026-01-15 15:56:39 [http-nio-8081-exec-1] WARN  tracklogger -
+				Unauthorized clientId attempted: supee. Only SUPER is allowed
+2026-01-15 16:28:29 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:28:55 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:28:56 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report API took 517 ms for client: super
+2026-01-15 16:28:56 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:30:41 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:30:41 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report API took 28 ms for client: super
+2026-01-15 16:30:41 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:31:20 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:31:20 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report API took 25 ms for client: super
+2026-01-15 16:31:20 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:32:02 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:32:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:32:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report API took 28 ms for client: super
+2026-01-15 16:32:49 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:33:05 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:33:05 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report API took 26 ms for client: super
+2026-01-15 16:33:05 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:33:21 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:33:21 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report API took 31 ms for client: super
+2026-01-15 16:33:21 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:33:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:33:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				Applying filter: msgId LIKE 1010433
+2026-01-15 16:33:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report API took 31 ms for client: super
+2026-01-15 16:33:47 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:34:13 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:34:13 [http-nio-8081-exec-2] INFO  tracklogger -
+				Applying filter: msgId LIKE 1010433
+2026-01-15 16:34:13 [http-nio-8081-exec-2] INFO  tracklogger -
+				Applying filter: destinationNo = 910000010433
+2026-01-15 16:34:13 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report API took 25 ms for client: super
+2026-01-15 16:34:13 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:34:19 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:34:19 [http-nio-8081-exec-4] INFO  tracklogger -
+				Applying filter: msgId LIKE 1010433
+2026-01-15 16:34:19 [http-nio-8081-exec-4] INFO  tracklogger -
+				Applying filter: destinationNo = 910003410433
+2026-01-15 16:34:19 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report API took 28 ms for client: super
+2026-01-15 16:34:19 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:34:36 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:34:36 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report API took 30 ms for client: super
+2026-01-15 16:34:36 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:36:16 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:36:16 [http-nio-8081-exec-6] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 16:36:40 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:36:40 [http-nio-8081-exec-8] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:36:49 [http-nio-8081-exec-9] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:36:49 [http-nio-8081-exec-9] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:37:57 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:37:57 [http-nio-8081-exec-2] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:38:40 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:38:40 [http-nio-8081-exec-4] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=10
+2026-01-15 16:46:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:46:02 [http-nio-8081-exec-2] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=10
+2026-01-15 16:46:24 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:46:24 [http-nio-8081-exec-3] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:55:05 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:55:06 [http-nio-8081-exec-2] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:55:13 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:55:13 [http-nio-8081-exec-3] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:55:16 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:55:16 [http-nio-8081-exec-4] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:55:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:55:41 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:55:56 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:55:56 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:56:05 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:56:05 [http-nio-8081-exec-8] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 16:56:21 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 16:56:22 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 16:59:58 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 16:59:59 [http-nio-8081-exec-1] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=0
+2026-01-15 17:00:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:00:17 [http-nio-8081-exec-3] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=10
+2026-01-15 17:01:01 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:01:01 [http-nio-8081-exec-4] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:01:18 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:01:18 [http-nio-8081-exec-5] INFO  tracklogger -
+				Skipping graph calculation (firstTime=false). Using cached totalCount=10
+2026-01-15 17:01:27 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:01:28 [http-nio-8081-exec-6] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:01:44 [http-nio-8081-exec-7] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:01:44 [http-nio-8081-exec-7] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:02:06 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:02:06 [http-nio-8081-exec-8] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:02:15 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:02:15 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:15:28 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:15:38 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:15:43 [http-nio-8081-exec-6] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:15:43 [http-nio-8081-exec-6] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:15:47 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:16:24 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:17:15 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:17:16 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:17:33 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:17:33 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:18:01 [http-nio-8081-exec-4] ERROR tracklogger -
+				clientId is missing
+2026-01-15 17:18:11 [http-nio-8081-exec-6] INFO  tracklogger -
+				pageNo and pageSize are mandatory
+2026-01-15 17:18:19 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:18:20 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:19:16 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:19:17 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:20:07 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:20:07 [http-nio-8081-exec-10] INFO  tracklogger -
+				Applying global search across msgId, destinationNo, status. searchValue=FAILED
+2026-01-15 17:20:07 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:21:30 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:21:30 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:21:46 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:21:46 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:24:55 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:24:55 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:25:18 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:25:18 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:25:40 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:25:40 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:26:05 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:26:05 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:26:19 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 17:26:19 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 17:27:26 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:27:26 [http-nio-8081-exec-3] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:27:45 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:27:45 [http-nio-8081-exec-5] INFO  tracklogger -
+				Graph data generated successfully for client: SUPER
+2026-01-15 17:32:07 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:35:22 [http-nio-8081-exec-5] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 17:44:00 [http-nio-8081-exec-1] WARN  tracklogger -
+				Unauthorized clientId: SUPERj
+2026-01-15 17:46:36 [http-nio-8081-exec-4] WARN  tracklogger -
+				Unauthorized clientId attempted: superr. Only SUPER is allowed
+2026-01-15 17:48:56 [http-nio-8081-exec-6] WARN  tracklogger -
+				Unauthorized clientId: SUPERj
+2026-01-15 17:49:00 [http-nio-8081-exec-8] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 18:15:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER role: Showing all data
+2026-01-15 18:15:39 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 18:15:40 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 18:16:00 [http-nio-8081-exec-2] INFO  tracklogger -
+				ADMIN role: Showing only self-created data
+2026-01-15 18:16:00 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: admin
+2026-01-15 18:16:00 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: admin
+2026-01-15 18:16:14 [http-nio-8081-exec-5] INFO  tracklogger -
+				SUPER role: Showing all data
+2026-01-15 18:16:14 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 18:16:14 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 18:16:24 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 18:16:24 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: supjr
+2026-01-15 18:16:25 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: supjr
+2026-01-15 18:16:32 [http-nio-8081-exec-6] INFO  tracklogger -
+				ADMIN role: Showing only self-created data
+2026-01-15 18:16:32 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: admin
+2026-01-15 18:16:32 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report fetched successfully for client: admin
+2026-01-15 18:18:29 [http-nio-8081-exec-1] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 18:18:29 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: admin
+2026-01-15 18:18:30 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: admin
+2026-01-15 18:18:33 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 18:18:33 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: admin
+2026-01-15 18:18:33 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: admin
+2026-01-15 18:18:39 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 18:18:39 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 18:18:39 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:00:37 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:00:37 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:00:38 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:01:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:01:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:01:09 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:01:32 [http-nio-8081-exec-4] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 19:11:39 [http-nio-8081-exec-1] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 19:11:52 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:11:52 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:11:52 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:17:39 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for clientId super: USER
+2026-01-15 19:17:39 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:17:39 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER role: Showing only self-created data (created_by = super)
+2026-01-15 19:17:39 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:17:47 [http-nio-8081-exec-3] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 19:19:34 [http-nio-8081-exec-2] INFO  tracklogger -
+				Role detected for clientId super: SUPER
+2026-01-15 19:19:34 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:19:34 [http-nio-8081-exec-2] INFO  tracklogger -
+				SUPER role: Showing all data
+2026-01-15 19:19:35 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:19:37 [http-nio-8081-exec-3] INFO  tracklogger -
+				Role detected for clientId super: SUPER
+2026-01-15 19:19:37 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:19:37 [http-nio-8081-exec-3] INFO  tracklogger -
+				SUPER role: Showing all data
+2026-01-15 19:19:37 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:37 [http-nio-8081-exec-2] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:37 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:37 [http-nio-8081-exec-2] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:44 [http-nio-8081-exec-3] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:44 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:44 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:45 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:46 [http-nio-8081-exec-5] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:46 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:46 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:46 [http-nio-8081-exec-6] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:46 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:46 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:47 [http-nio-8081-exec-7] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:47 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:47 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:47 [http-nio-8081-exec-8] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:47 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:20:47 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:20:56 [http-nio-8081-exec-9] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:20:56 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:20:56 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:21:00 [http-nio-8081-exec-10] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:21:00 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: SUPEddR
+2026-01-15 19:21:00 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: SUPEddR
+2026-01-15 19:21:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				USER role: Showing only self-created data
+2026-01-15 19:21:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:21:04 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:21:09 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 19:23:01 [http-nio-8081-exec-2] INFO  tracklogger -
+				Summary report request received for client: SUPER
+2026-01-15 19:23:05 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:05 [http-nio-8081-exec-3] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:07 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:07 [http-nio-8081-exec-4] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:08 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:08 [http-nio-8081-exec-5] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:09 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:09 [http-nio-8081-exec-6] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:10 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:10 [http-nio-8081-exec-7] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:11 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:11 [http-nio-8081-exec-8] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:12 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:12 [http-nio-8081-exec-10] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:13 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report request received for client: SUPER
+2026-01-15 19:23:13 [http-nio-8081-exec-9] INFO  tracklogger -
+				Message report fetched successfully for client: SUPER
+2026-01-15 19:23:22 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:23:22 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: super
+2026-01-15 19:25:13 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report request received for client: super
+2026-01-15 19:25:13 [http-nio-8081-exec-1] INFO  tracklogger -
+				Message report fetched successfully for client: super

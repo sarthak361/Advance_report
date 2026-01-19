@@ -1,8 +1,6 @@
 package com.example.advancereport.AdvanceReport.responseRequest;
 import lombok.Data;
 
-import com.fasterxml.jackson.annotation.JsonProperty;
-
 @Data
 public class MessageReportRequest {
 
